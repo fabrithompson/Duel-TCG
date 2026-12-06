@@ -36,7 +36,7 @@ Play Console → Crear app:
 
 | Campo | Qué poner |
 | --- | --- |
-| Nombre de la app | `Duel: torneos TCG y café` |
+| Nombre de la app | `Duel` |
 | Idioma predeterminado | Español (Latinoamérica) – es-419 |
 | App o juego | App |
 | Gratis o pagada | Gratis |
@@ -113,7 +113,7 @@ No marques: ubicación, contactos, mensajes, audio, archivos, calendario, salud,
 
 ## 3. Ficha de Play Store
 
-**Nombre** (máx. 30): `Duel: torneos TCG y café`
+**Nombre** (máx. 30): `Duel`
 
 **Descripción breve** (máx. 80):
 
