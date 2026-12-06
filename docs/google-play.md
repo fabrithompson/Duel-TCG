@@ -4,7 +4,7 @@ Paso a paso para publicar Duel con la cuenta personal de desarrollador. Los text
 
 ## El logo
 
-Play rechaza o suspende las apps que usan marcas de otros en el ícono o en las imágenes de la ficha. El logo de Duel (`assets/brand/duel-logo.svg`) tiene cartas con dorsos propios, sin nombres ni logos de juegos. Ojo si se cambia: el anterior tenía una carta de Pokémon y no se podía publicar con él.
+Play rechaza o suspende las apps que usan marcas de otros en el ícono o en las imágenes de la ficha. El logo de Duel (`assets/brand/duel-logo.svg`) es una taza de café sobre su plato con tres cartas detrás, todas con el mismo dorso propio de Duel (bordó, marco dorado y un grano de café). No tiene nombres, logos ni dorsos de otros juegos. Ojo si se cambia: el primero tenía una carta de Pokémon y no se podía publicar con él.
 
 Del SVG salen `assets/icon.png`, `assets/adaptive-icon.png`, `assets/favicon.png`, `assets/brand/duel-logo.png` y los íconos de `public/`. El ícono de 512 × 512 de la ficha es `public/icono-512.png`.
 
